@@ -1,3 +1,7 @@
+---
+created: 2027/01/02 00:30
+updated: 2027/01/02 01:17
+---
 # Ubuntu 极简搭配
 
 繁易简难，能用默认就不折腾。
@@ -71,3 +75,4 @@ sudo apt install gnome-shell-extension-manager
 - **动态壁纸**：`Hanabi`（https://github.com/jeffshee/gnome-ext-hanabi ）
   - 在 Hanabi 设置底部 **Developer** 里打开 **Enable Graphics Offload**（大幅降 CPU/GPU 占用）
   - 壁纸站：[MoeWalls](https://moewalls.com)（4K/60fps MP4 免费直下）
+  - 当前壁纸：[Window - The Last of Us](https://moewalls.com/lifestyle/window-the-last-of-us-live-wallpaper/)
