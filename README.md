@@ -6,6 +6,7 @@
 
 ```sh
 sudo apt update
+# 自动安装推荐版本驱动
 sudo ubuntu-drivers install
 sudo reboot
 ```
