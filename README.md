@@ -36,6 +36,7 @@ echo 'eval "$(~/.local/bin/mise activate zsh)"' >> ~/.zshrc
 - **Syncthing**：`sudo apt install syncthing`
 - **EasyTier**（非自建可用 ZeroTier）：内网穿透
 - **Obsidian**：https://obsidian.md
+- **Celluloid**（视频播放器）：`sudo apt install celluloid`
 
 ## 输入法
 
